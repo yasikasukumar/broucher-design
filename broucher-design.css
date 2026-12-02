@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Brochure</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="brochure">
+
+<div class="left">
+<h1>FUTURE<br><span>STARTS HERE!</span></h1>
+
+<img src="https://images.unsplash.com/photo-1562774053-701939374585?w=600"
+alt="College building">
+
+<p>Learn Today. Lead Tomorrow.</p>
+
+<h3>ADMISSIONS OPEN 2026-27</h3>
+
+<button>JOIN NOW</button>
+</div>
+
+<div class="right">
+
+<h2>WELCOME TO<br>OUR COLLEGE</h2>
+
+<p>
+Discover your potential and build your future
+with quality education, innovation and creativity.
+</p>
+
+<h3>WHY CHOOSE US?</h3>
+
+<ul>
+<li>Experienced Faculty</li>
+<li>Modern Laboratories</li>
+<li>Placement Opportunities</li>
+<li>Smart Classrooms</li>
+<li>Sports and Cultural Activities</li>
+</ul>
+
+<h3>OUR COURSES</h3>
+
+<div class="courses">
+<p>Computer Science Engineering</p>
+<p>Information Technology</p>
+<p>Electronics Engineering</p>
+<p>Mechanical Engineering</p>
+</div>
+
+<div class="contact">
+<h3>CONTACT US</h3>
+<p>📍 Chennai, Tamil Nadu</p>
+<p>📞 9876543210</p>
+<p>✉ college@gmail.com</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
+
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif;
+}
+
+body {
+background: #e9e9f2;
+padding: 40px 15px;
+}
+
+.brochure {
+max-width: 900px;
+min-height: 600px;
+margin: auto;
+display: flex;
+background: white;
+box-shadow: 0 10px 30px #0003;
+border-radius: 15px;
+overflow: hidden;
+}
+
+.left {
+width: 45%;
+background: linear-gradient(145deg, #25104b, #7138a8);
+color: white;
+padding: 45px 30px;
+text-align: center;
+}
+
+.left h1 {
+font-size: 38px;
+margin-bottom: 25px;
+}
+
+.left span {
+color: #ffbd39;
+}
+
+.left img {
+width: 100%;
+height: 220px;
+object-fit: cover;
+border-radius: 12px;
+}
+
+.left p {
+font-size: 19px;
+margin: 25px 0;
+}
+
+.left h3 {
+color: #ffbd39;
+margin: 20px 0;
+}
+
+button {
+padding: 13px 30px;
+background: #ffbd39;
+color: #25104b;
+border: none;
+border-radius: 25px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.right {
+width: 55%;
+padding: 40px 35px;
+}
+
+.right h2 {
+color: #7138a8;
+font-size: 30px;
+margin-bottom: 18px;
+}
+
+.right p {
+color: #555;
+line-height: 1.6;
+margin-bottom: 15px;
+}
+
+.right h3 {
+color: #25104b;
+margin: 22px 0 12px;
+border-left: 4px solid #ffbd39;
+padding-left: 10px;
+}
+
+ul {
+padding-left: 25px;
+line-height: 2;
+color: #555;
+}
+
+.courses p {
+background: #f2ebfa;
+padding: 9px;
+margin-bottom: 8px;
+border-radius: 6px;
+color: #4b2675;
+}
+
+.contact {
+margin-top: 20px;
+border-top: 2px solid #eee;
+padding-top: 10px;
+}
+
+@media(max-width: 650px) {
+.brochure {
+flex-direction: column;
+}
+
+.left, .right {
+width: 100%;
+}
+}
+</style>
